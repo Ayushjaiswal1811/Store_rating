@@ -15,7 +15,7 @@ A full-stack web application that allows users to rate and review stores, design
 
 ## 🛠️ Tech Stack
 **Frontend:** React, HTML, CSS  
-**Backend:** Java, Spring Boot  
+**Backend:** express.js, node.js  
 **Database:** MySQL  
 **Tools:** Git, GitHub, Postman
 
@@ -48,3 +48,4 @@ A full-stack web application that allows users to rate and review stores, design
 - Implemented REST APIs and database relationships
 
 - Improved understanding of scalable application design
+
